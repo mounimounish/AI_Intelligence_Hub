@@ -1,0 +1,82 @@
+[
+    {
+        "tool": "Translator",
+        "description": "Translated text from English to Telugu.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "NER",
+        "description": "Entities identified.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Translator",
+        "description": "Translated text from English to Telugu.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Summarizer",
+        "description": "Text summarized.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Sentiment",
+        "description": "Sentiment analyzed.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Generator",
+        "description": "Text generated.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Generator",
+        "description": "Text generated.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Generator",
+        "description": "Text generated.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Q&A",
+        "description": "Answer found.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Translator",
+        "description": "Translated text from Kannada to English.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Translator",
+        "description": "Translated text from English to Telugu.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Translator",
+        "description": "Translated text from English to Telugu.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Translator",
+        "description": "Translated text from English to Telugu.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Translator",
+        "description": "Translated text from English to Kannada.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Translator",
+        "description": "Translated text from English to Kannada.",
+        "timestamp": "N/A"
+    },
+    {
+        "tool": "Translator",
+        "description": "Translated text from Kannada to English.",
+        "timestamp": "N/A"
+    }
+]
